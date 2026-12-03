@@ -1,0 +1,196 @@
+#EXTM3U
+# 以下频道地址由用户提供，请确认你有权使用；本列表仅供个人播放。
+# 分组：央视高清 / 央视卫视720P / 央视卫视1080P
+
+#EXTINF:-1 tvg-name="CCTV1综合" group-title="央视高清",CCTV1综合
+http://74.91.26.218:82/live/cctv1hd.m3u8
+#EXTINF:-1 tvg-name="CCTV2财经" group-title="央视高清",CCTV2财经
+http://74.91.26.218:82/live/cctv2hd.m3u8
+#EXTINF:-1 tvg-name="CCTV3综艺" group-title="央视高清",CCTV3综艺
+http://74.91.26.218:82/live/cctv3hd.m3u8
+#EXTINF:-1 tvg-name="CCTV4中文国际" group-title="央视高清",CCTV4中文国际
+http://74.91.26.218:82/live/cctv4hd.m3u8
+#EXTINF:-1 tvg-name="CCTV5体育" group-title="央视高清",CCTV5体育
+http://74.91.26.218:82/live/cctv5hd.m3u8
+#EXTINF:-1 tvg-name="CCTV6电影" group-title="央视高清",CCTV6电影
+http://74.91.26.218:82/live/cctv6hd.m3u8
+#EXTINF:-1 tvg-name="CCTV7国防军事" group-title="央视高清",CCTV7国防军事
+http://74.91.26.218:82/live/cctv7hd.m3u8
+#EXTINF:-1 tvg-name="CCTV8电视剧" group-title="央视高清",CCTV8电视剧
+http://74.91.26.218:82/live/cctv8hd.m3u8
+#EXTINF:-1 tvg-name="CCTV9纪录" group-title="央视高清",CCTV9纪录
+http://74.91.26.218:82/live/cctv9hd.m3u8
+#EXTINF:-1 tvg-name="CCTV10科教" group-title="央视高清",CCTV10科教
+http://74.91.26.218:82/live/cctv10hd.m3u8
+#EXTINF:-1 tvg-name="CCTV11戏曲" group-title="央视高清",CCTV11戏曲
+http://74.91.26.218:82/live/cctv11hd.m3u8
+#EXTINF:-1 tvg-name="CCTV12社会与法" group-title="央视高清",CCTV12社会与法
+http://74.91.26.218:82/live/cctv12hd.m3u8
+#EXTINF:-1 tvg-name="CCTV13新闻" group-title="央视高清",CCTV13新闻
+http://74.91.26.218:82/live/cctv13hd.m3u8
+#EXTINF:-1 tvg-name="CCTV14少儿" group-title="央视高清",CCTV14少儿
+http://74.91.26.218:82/live/cctv14hd.m3u8
+#EXTINF:-1 tvg-name="CCTV15音乐" group-title="央视高清",CCTV15音乐
+http://74.91.26.218:82/live/cctv15hd.m3u8
+#EXTINF:-1 tvg-name="CCTV16奥林匹克" group-title="央视高清",CCTV16奥林匹克
+http://74.91.26.218:82/live/cctv16hd.m3u8
+#EXTINF:-1 tvg-name="CCTV17农业农村" group-title="央视高清",CCTV17农业农村
+http://74.91.26.218:82/live/cctv17hd.m3u8
+#EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="央视高清",CCTV5+体育赛事
+http://74.91.26.218:82/live/cctv5p.m3u8
+
+#EXTINF:-1 tvg-name="CCTV-1综合" group-title="央视卫视720P",CCTV-1综合
+http://173.208.212.130:8181/720p/cctv1.m3u8
+#EXTINF:-1 tvg-name="CCTV-2财经" group-title="央视卫视720P",CCTV-2财经
+http://173.208.212.130:8181/720p/cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV-3综艺" group-title="央视卫视720P",CCTV-3综艺
+http://173.208.212.130:8181/720p/cctv3.m3u8
+#EXTINF:-1 tvg-name="CCTV-4中文国际" group-title="央视卫视720P",CCTV-4中文国际
+http://173.208.212.130:8181/720p/cctv4.m3u8
+#EXTINF:-1 tvg-name="CCTV-5体育" group-title="央视卫视720P",CCTV-5体育
+http://173.208.212.130:8181/720p/cctv5.m3u8
+#EXTINF:-1 tvg-name="CCTV-6电影" group-title="央视卫视720P",CCTV-6电影
+http://173.208.212.130:8181/720p/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV-7国防军事" group-title="央视卫视720P",CCTV-7国防军事
+http://173.208.212.130:8181/720p/cctv7.m3u8
+#EXTINF:-1 tvg-name="CCTV-8电视剧" group-title="央视卫视720P",CCTV-8电视剧
+http://173.208.212.130:8181/720p/cctv8.m3u8
+#EXTINF:-1 tvg-name="CCTV-9纪录" group-title="央视卫视720P",CCTV-9纪录
+http://173.208.212.130:8181/720p/cctv9.m3u8
+#EXTINF:-1 tvg-name="CCTV-10科教" group-title="央视卫视720P",CCTV-10科教
+http://173.208.212.130:8181/720p/cctv10.m3u8
+#EXTINF:-1 tvg-name="CCTV-11戏曲" group-title="央视卫视720P",CCTV-11戏曲
+http://173.208.212.130:8181/720p/cctv11.m3u8
+#EXTINF:-1 tvg-name="CCTV-12社会与法" group-title="央视卫视720P",CCTV-12社会与法
+http://173.208.212.130:8181/720p/cctv12.m3u8
+#EXTINF:-1 tvg-name="CCTV-13新闻" group-title="央视卫视720P",CCTV-13新闻
+http://173.208.212.130:8181/720p/cctv13.m3u8
+#EXTINF:-1 tvg-name="CCTV-14少儿" group-title="央视卫视720P",CCTV-14少儿
+http://173.208.212.130:8181/720p/cctv14.m3u8
+#EXTINF:-1 tvg-name="CCTV-15音乐" group-title="央视卫视720P",CCTV-15音乐
+http://173.208.212.130:8181/720p/cctv15.m3u8
+#EXTINF:-1 tvg-name="CCTV-16奥林匹克" group-title="央视卫视720P",CCTV-16奥林匹克
+http://173.208.212.130:8181/720p/cctv16.m3u8
+#EXTINF:-1 tvg-name="CCTV-17农业农村" group-title="央视卫视720P",CCTV-17农业农村
+http://173.208.212.130:8181/720p/cctv17.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+HD" group-title="央视卫视720P",CCTV-5+HD
+http://173.208.212.130:8181/720p/cctv5p.m3u8
+#EXTINF:-1 tvg-name="CCTV-4K超高清" group-title="央视卫视720P",CCTV-4K超高清
+http://173.208.212.130:8181/720p/cctv4k.m3u8
+#EXTINF:-1 tvg-name="CCTV-8K超高清" group-title="央视卫视720P",CCTV-8K超高清
+http://173.208.212.130:8181/720p/cctv8k.m3u8
+#EXTINF:-1 tvg-name="重温经典" group-title="央视卫视720P",重温经典
+http://173.208.212.130:8181/720p/cwjd.m3u8
+#EXTINF:-1 tvg-name="CCTV-第一剧场" group-title="央视卫视720P",CCTV-第一剧场
+http://173.208.212.130:8181/720p/dyjc.m3u8
+#EXTINF:-1 tvg-name="CCTV-风云剧场" group-title="央视卫视720P",CCTV-风云剧场
+http://173.208.212.130:8181/720p/fyjc.m3u8
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视卫视720P",CCTV-怀旧剧场
+http://173.208.212.130:8181/720p/hjjc.m3u8
+#EXTINF:-1 tvg-name="CCTV-兵器科技" group-title="央视卫视720P",CCTV-兵器科技
+http://173.208.212.130:8181/720p/gfjs.m3u8
+#EXTINF:-1 tvg-name="CCTV-女性时尚" group-title="央视卫视720P",CCTV-女性时尚
+http://173.208.212.130:8181/720p/nxss.m3u8
+#EXTINF:-1 tvg-name="CCTV-世界地理" group-title="央视卫视720P",CCTV-世界地理
+http://173.208.212.130:8181/720p/sjdl.m3u8
+#EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视卫视720P",CCTV-卫生健康
+http://173.208.212.130:8181/720p/wsjk.m3u8
+#EXTINF:-1 tvg-name="CCTV-央视文化精品" group-title="央视卫视720P",CCTV-央视文化精品
+http://173.208.212.130:8181/720p/ysjp.m3u8
+#EXTINF:-1 tvg-name="CCTV-风云音乐" group-title="央视卫视720P",CCTV-风云音乐
+http://173.208.212.130:8181/720p/fyyy.m3u8
+#EXTINF:-1 tvg-name="CCTV-央视台球" group-title="央视卫视720P",CCTV-央视台球
+http://173.208.212.130:8181/720p/ystq.m3u8
+#EXTINF:-1 tvg-name="CCTV-风云足球" group-title="央视卫视720P",CCTV-风云足球
+http://173.208.212.130:8181/720p/fyzq.m3u8
+#EXTINF:-1 tvg-name="CCTV-高尔夫网球" group-title="央视卫视720P",CCTV-高尔夫网球
+http://173.208.212.130:8181/720p/ge%E8%B4%AD%E7%89%A9.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央视卫视720P",湖南卫视
+http://173.208.212.130:8181/720p/hnws.m3u8
+#EXTINF:-1 tvg-name="河北卫视" group-title="央视卫视720P",河北卫视
+http://173.208.212.130:8181/720p/hews.m3u8
+#EXTINF:-1 tvg-name="山东卫视" group-title="央视卫视720P",山东卫视
+http://173.208.212.130:8181/720p/sdws.m3u8
+#EXTINF:-1 tvg-name="天津卫视" group-title="央视卫视720P",天津卫视
+http://173.208.212.130:8181/720p/tjws.m3u8
+#EXTINF:-1 tvg-name="安徽卫视" group-title="央视卫视720P",安徽卫视
+http://173.208.212.130:8181/720p/ahws.m3u8
+#EXTINF:-1 tvg-name="北京卫视" group-title="央视卫视720P",北京卫视
+http://173.208.212.130:8181/720p/bjws.m3u8
+#EXTINF:-1 tvg-name="东方卫视" group-title="央视卫视720P",东方卫视
+http://173.208.212.130:8181/720p/dfws.m3u8
+#EXTINF:-1 tvg-name="广东卫视" group-title="央视卫视720P",广东卫视
+http://173.208.212.130:8181/720p/gdws.m3u8
+#EXTINF:-1 tvg-name="河南卫视" group-title="央视卫视720P",河南卫视
+http://173.208.212.130:8181/720p/haws.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央视卫视720P",江苏卫视
+http://173.208.212.130:8181/720p/jsws.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="央视卫视720P",深圳卫视
+http://173.208.212.130:8181/720p/szws.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央视卫视720P",浙江卫视
+http://173.208.212.130:8181/720p/zjws.m3u8
+
+#EXTINF:-1 tvg-name="CCTV-1综合" group-title="央视卫视1080P",CCTV-1综合
+http://173.208.212.130:8181/1080p/cctv1.m3u8
+#EXTINF:-1 tvg-name="CCTV-2财经" group-title="央视卫视1080P",CCTV-2财经
+http://173.208.212.130:8181/1080p/cctv2.m3u8
+#EXTINF:-1 tvg-name="CCTV-3综艺" group-title="央视卫视1080P",CCTV-3综艺
+http://173.208.212.130:8181/1080p/cctv3.m3u8
+#EXTINF:-1 tvg-name="CCTV-4中文国际" group-title="央视卫视1080P",CCTV-4中文国际
+http://173.208.212.130:8181/1080p/cctv4.m3u8
+#EXTINF:-1 tvg-name="CCTV-5体育" group-title="央视卫视1080P",CCTV-5体育
+http://173.208.212.130:8181/1080p/cctv5.m3u8
+#EXTINF:-1 tvg-name="CCTV-6电影" group-title="央视卫视1080P",CCTV-6电影
+http://173.208.212.130:8181/1080p/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV-7国防军事" group-title="央视卫视1080P",CCTV-7国防军事
+http://173.208.212.130:8181/1080p/cctv7.m3u8
+#EXTINF:-1 tvg-name="CCTV-8电视剧" group-title="央视卫视1080P",CCTV-8电视剧
+http://173.208.212.130:8181/1080p/cctv8.m3u8
+#EXTINF:-1 tvg-name="CCTV-9纪录" group-title="央视卫视1080P",CCTV-9纪录
+http://173.208.212.130:8181/1080p/cctv9.m3u8
+#EXTINF:-1 tvg-name="CCTV-10科教" group-title="央视卫视1080P",CCTV-10科教
+http://173.208.212.130:8181/1080p/cctv10.m3u8
+#EXTINF:-1 tvg-name="CCTV-11戏曲" group-title="央视卫视1080P",CCTV-11戏曲
+http://173.208.212.130:8181/1080p/cctv11.m3u8
+#EXTINF:-1 tvg-name="CCTV-12社会与法" group-title="央视卫视1080P",CCTV-12社会与法
+http://173.208.212.130:8181/1080p/cctv12.m3u8
+#EXTINF:-1 tvg-name="CCTV-13新闻" group-title="央视卫视1080P",CCTV-13新闻
+http://173.208.212.130:8181/1080p/cctv13.m3u8
+#EXTINF:-1 tvg-name="CCTV-14少儿" group-title="央视卫视1080P",CCTV-14少儿
+http://173.208.212.130:8181/1080p/cctv14.m3u8
+#EXTINF:-1 tvg-name="CCTV-15音乐" group-title="央视卫视1080P",CCTV-15音乐
+http://173.208.212.130:8181/1080p/cctv15.m3u8
+#EXTINF:-1 tvg-name="CCTV-16奥林匹克" group-title="央视卫视1080P",CCTV-16奥林匹克
+http://173.208.212.130:8181/1080p/cctv16.m3u8
+#EXTINF:-1 tvg-name="CCTV-17农业农村" group-title="央视卫视1080P",CCTV-17农业农村
+http://173.208.212.130:8181/1080p/cctv17.m3u8
+#EXTINF:-1 tvg-name="CCTV-5+HD" group-title="央视卫视1080P",CCTV-5+HD
+http://173.208.212.130:8181/1080p/cctv5p.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="央视卫视1080P",湖南卫视
+http://173.208.212.130:8181/1080p/hnws.m3u8
+#EXTINF:-1 tvg-name="浙江卫视" group-title="央视卫视1080P",浙江卫视
+http://173.208.212.130:8181/1080p/zjws.m3u8
+#EXTINF:-1 tvg-name="江苏卫视" group-title="央视卫视1080P",江苏卫视
+http://173.208.212.130:8181/1080p/jsws.m3u8
+#EXTINF:-1 tvg-name="劲爆体育" group-title="央视卫视1080P",劲爆体育
+http://173.208.212.130:8181/1080p/jbty.m3u8
+#EXTINF:-1 tvg-name="成龙影院" group-title="央视卫视1080P",成龙影院
+http://173.208.212.130:8181/1080p/vlcl.m3u8
+#EXTINF:-1 tvg-name="周星驰影院" group-title="央视卫视1080P",周星驰影院
+http://173.208.212.130:8181/1080p/vlzxc.m3u8
+#EXTINF:-1 tvg-name="林正英影院" group-title="央视卫视1080P",林正英影院
+http://173.208.212.130:8181/1080p/vllzy.m3u8
+#EXTINF:-1 tvg-name="邵氏楚原专场" group-title="央视卫视1080P",邵氏楚原专场
+http://173.208.212.130:8181/1080p/sscy.m3u8
+#EXTINF:-1 tvg-name="邵氏功夫电影" group-title="央视卫视1080P",邵氏功夫电影
+http://173.208.212.130:8181/1080p/ssgf.m3u8
+#EXTINF:-1 tvg-name="邵氏女侠" group-title="央视卫视1080P",邵氏女侠
+http://173.208.212.130:8181/1080p/ssnx.m3u8
+#EXTINF:-1 tvg-name="邵氏奇案" group-title="央视卫视1080P",邵氏奇案
+http://173.208.212.130:8181/1080p/ssqa.m3u8
+#EXTINF:-1 tvg-name="邵氏武侠电影" group-title="央视卫视1080P",邵氏武侠电影
+http://173.208.212.130:8181/1080p/sswx.m3u8
+#EXTINF:-1 tvg-name="邵氏喜剧电影" group-title="央视卫视1080P",邵氏喜剧电影
+http://173.208.212.130:8181/1080p/ssxj.m3u8
+#EXTINF:-1 tvg-name="邵氏张彻专场" group-title="央视卫视1080P",邵氏张彻专场
+http://173.208.212.130:8181/1080p/sszc.m3u8
