@@ -1,0 +1,5 @@
+build/
+IPTVPlayer.xcodeproj/
+*.xcuserdatad/
+*.xcuserstate
+.DS_Store
