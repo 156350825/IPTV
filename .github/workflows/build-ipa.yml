@@ -17,6 +17,48 @@ jobs:
         run: xcodegen generate --spec project.yml
 
       - name: Build unsigned IPA
+        run: |
+          set -euo pipefail
+          xcodebuild clean archive \
+            -project IPTVPlayer.xcodeproj \
+            -scheme IPTVPlayer \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination generic/platform=iOS \
+            -archivePath "$PWD/build/IPTVPlayer.xcarchive" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            DEVELOPMENT_TEAM= \
+            PROVISIONING_PROFILE_SPECIFIER=
+          mkdir -p build/Payload
+          cp -R build/IPTVPlayer.xcarchive/Products/Applications/IPTVPlayer.app build/Payload/
+          cd build
+          zip -qry IPTVPlayer.ipa Payload
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: IPTVPlayer-unsigned-ipa
+          path: build/IPTVPlayer.ipa
+name: Build IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate --spec project.yml
+
+      - name: Build unsigned IPA
         run: |name: Build IPA
 
 on:
